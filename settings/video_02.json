@@ -1,0 +1,110 @@
+{
+  "command": [
+    "/Users/user/Downloads/files/.venv/bin/python3",
+    "run.py",
+    "/Users/user/Downloads/vartm-flow-front-datasets/assets/recordings/input_2.mp4",
+    "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/v2_overlay.mp4",
+    "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/v2_area.png",
+    "524",
+    "30",
+    "3",
+    "1",
+    "--timing-profile",
+    "zero-frame",
+    "--connectivity",
+    "4",
+    "--min-component-pixels",
+    "50",
+    "--history-mode",
+    "consecutive",
+    "--confirmation-frames",
+    "20",
+    "--combine-history-overlay",
+    "--yolo-export-dir",
+    "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/yolo",
+    "--settings-output",
+    "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/settings.json"
+  ],
+  "source": {
+    "video_path": "/Users/user/Downloads/vartm-flow-front-datasets/assets/recordings/input_2.mp4",
+    "width": 1920,
+    "height": 1088,
+    "fps": 3.33,
+    "reported_frame_count": 100
+  },
+  "outputs": {
+    "overlay_video": "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/v2_overlay.mp4",
+    "area_plot": "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/v2_area.png",
+    "area_csv": "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/v2_area.csv",
+    "yolo_export_dir": "/Users/user/Downloads/files/video2_20frame_lightaware_yolo/yolo"
+  },
+  "processing": {
+    "reference": "first frame",
+    "processing_width": 524,
+    "processing_height": 296,
+    "calibration_frames": 30,
+    "spatial_blur_sigma": 2.0,
+    "sigma_floor": 0.004,
+    "write_stride": 3,
+    "output_fps_multiplier": 1.0,
+    "median_calibrated_sigma": 0.004039654042571783
+  },
+  "detection": {
+    "weak_threshold_sigma": 18.0,
+    "strong_threshold_sigma": 21.0,
+    "timing_profile": "zero-frame",
+    "near_delay_seconds": 0.0,
+    "seed_delay_seconds": 0.0,
+    "evidence_cap": 2.0,
+    "evidence_decay": 0.7,
+    "connectivity": 4,
+    "minimum_component_pixels": 50,
+    "component_filter_order": "hysteresis, size filter, 5x5 closing",
+    "closing_kernel": [
+      5,
+      5
+    ],
+    "roi_insets_left_top_right_bottom": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "lighting_correction": {
+    "method": "robust whole-image frame-to-frame low-frequency correction",
+    "event_fraction": 0.6,
+    "change_floor_log_luminance": 0.01,
+    "inlier_sigma": 3.5,
+    "inlier_floor": 0.008,
+    "settle_time_seconds": 0.5,
+    "event_behavior": "pause accumulated evidence; retain corrected local detections when their novel coverage is below the event fraction"
+  },
+  "history": {
+    "mode": "consecutive",
+    "confirmation_frames": 20,
+    "overlay_combines_confirmed_and_temporary": true
+  },
+  "yolo_segmentation": {
+    "enabled": true,
+    "class_id": 0,
+    "class_name": "wet",
+    "mask_source": "confirmed OR temporary displayed mask",
+    "polygon_retrieval": "external contours with simple chain approximation",
+    "coordinates": "normalized x/y pairs",
+    "frame_count": 100,
+    "image_format": "JPEG",
+    "image_size": [
+      524,
+      296
+    ],
+    "dataset_split": "unsplit; data.yaml references all frames for train and val"
+  },
+  "video_encoding": {
+    "codec": "libx264",
+    "preset": "veryfast",
+    "crf": 22,
+    "pixel_format": "yuv420p",
+    "output_fps": 1.11
+  }
+}

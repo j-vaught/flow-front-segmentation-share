@@ -1,0 +1,11 @@
+video_id,source_video,viewer_video,yolo_dir,settings_file,processing_width,processing_height,source_width,source_height,source_fps,source_frames,k_weak,k_strong,timing_profile,confirmation_frames,min_component_pixels,connectivity,rolling_half_life_s,human_limiter,final_human_frame
+2,videos/source/input_2.mp4,videos/segmentation/video_02.mp4,yolo/video_02,settings/video_02.json,524,296,1920,1088,3.33,100,18,21,zero-frame,20,50,4,,none,
+3,videos/source/input_3.mp4,videos/segmentation/video_03.mp4,yolo/video_03,settings/video_03.json,524,296,1920,1088,3.33,200,18,21,zero-frame,50,50,4,,none,
+4,videos/source/input_4.mp4,videos/segmentation/video_04.mp4,yolo/video_04,settings/video_04.json,524,262,1048,524,30,8100,18,21,zero-frame,50,50,4,,none,
+5,videos/source/input_5.mp4,videos/segmentation/video_05.mp4,yolo/video_05,settings/video_05.json,524,262,1048,524,30,8100,18,21,zero-frame,50,50,4,,none,
+6,videos/source/input_6.mp4,videos/segmentation/video_06.mp4,yolo/video_06,settings/video_06.json,524,262,1048,524,30,8100,18,21,zero-frame,50,50,4,,none,
+7,videos/source/input_7.mp4,videos/segmentation/video_07.mp4,yolo/video_07,settings/video_07.json,524,262,1048,524,30,8100,18,21,fast,50,50,4,,none,
+8,videos/source/input_8.mp4,videos/segmentation/video_08.mp4,yolo/video_08,settings/video_08.json,524,262,1048,524,30,12600,16,19,zero-frame,50,50,4,,wet-minus-dry,11969
+9,videos/source/input_9.mp4,videos/segmentation/video_09.mp4,yolo/video_09,settings/video_09.json,524,262,1048,524,30,15469,16,19,zero-frame,50,50,4,30,wet-minus-dry,14695
+10,videos/source/input_10.mp4,videos/segmentation/video_10.mp4,yolo/video_10,settings/video_10.json,524,262,1048,524,30,11426,16,19,zero-frame,50,50,4,30,wet-minus-dry,10854
+11,videos/source/input_11.mp4,videos/segmentation/video_11.mp4,yolo/video_11,settings/video_11.json,524,262,1048,524,30,14876,16,19,zero-frame,50,50,4,30,wet-minus-dry,14131
